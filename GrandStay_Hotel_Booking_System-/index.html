@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GrandStay Hotel | Booking System</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand">🏨 GrandStay</div><nav><a href="#home">Home</a><a href="#rooms">Rooms</a><a href="#about">About</a><button class="btn small" onclick="openAuth('login')">Login</button><button class="btn small primary" onclick="openAuth('register')">Register</button></nav></header>
+<main>
+<section id="home" class="hero"><div><div class="badge">WELCOME TO GRANDSTAY</div><h1>Stay comfortable.<br><span>Book smarter.</span></h1><p>A complete hotel room booking system powered by HTML, CSS, JavaScript and Local Storage.</p><div class="actions"><button class="btn primary" onclick="scrollToRooms()">Explore Rooms</button><button class="btn" onclick="openAuth('login')">Customer Login</button></div></div><div class="hero-card"><div class="hero-icon">🛎️</div><h3>Easy booking</h3><p>Choose your room, dates and confirm your stay in seconds.</p></div></section>
+<section id="rooms" class="section"><div class="section-head"><div><div class="badge">OUR ROOMS</div><h2>Find your perfect room</h2></div><div class="filters"><select id="roomFilter" onchange="renderPublicRooms()"><option value="all">All Types</option><option>Single</option><option>Double</option><option>Deluxe</option><option>Suite</option></select><select id="priceFilter" onchange="renderPublicRooms()"><option value="all">Any Price</option><option value="5000">Under ₹5,000</option><option value="8000">Under ₹8,000</option><option value="12000">Under ₹12,000</option></select></div></div><div id="publicRooms" class="room-grid"></div></section>
+<section id="about" class="section muted"><div class="about-grid"><div><div class="badge">ABOUT</div><h2>Everything in one simple system.</h2><p>Customers can register, browse rooms, book stays and manage their bookings. Admins can manage rooms, customers and reservations from one dashboard.</p></div><div class="stats"><div><b>24/7</b><span>Booking access</span></div><div><b>100%</b><span>Local Storage</span></div><div><b>4</b><span>Room types</span></div></div></div></section>
+</main>
+<footer>© 2026 GrandStay Hotel • Educational project</footer>
+<div id="authModal" class="modal hidden"><div class="modal-box"><button class="close" onclick="closeAuth()">×</button><div class="tabs"><button id="loginTab" class="active" onclick="switchAuth('login')">Login</button><button id="registerTab" onclick="switchAuth('register')">Register</button></div><div id="authContent"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script></body></html>
